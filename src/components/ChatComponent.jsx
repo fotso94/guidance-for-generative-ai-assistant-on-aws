@@ -43,7 +43,7 @@ function ChatComponent({ signOut,user }) {
     const messagesEndRef = useRef(null);
     const inputRef = useRef(null);
     const [hoveredId, setHoveredId] = useState(null);
-    const [inputModel,setInputModel] = useState('nova-micro')
+    const [inputModel,setInputModel] = useState('nova-pro')
     
     
     const handleFileChange = async (file) => {
@@ -564,8 +564,8 @@ function ChatComponent({ signOut,user }) {
   
          </div> Amazon Bedrock Model:
             <select name="models" id="models" onChange={(e) => setInputModel(e.target.value)}>
-              <option value="nova-micro">Amazon Nova Micro</option>
-              <option value="claude-sonnet-35">Anthropic Claude 3.5 Sonnet</option>
+              <option value="nova-pro">Amazon Nova Pro</option>
+              <option value="claude-sonnet-4">Claude Sonnet 4</option>
             </select>
      
         </form> 
