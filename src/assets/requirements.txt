@@ -1,8 +1,10 @@
 boto3
-langchain
+langchain==0.3.12
 langchain-community
 langchain-aws
 langchain-core
+pydantic>=2.0.0
+pydantic-core
 requests
 beautifulsoup4
 youtube-transcript-api

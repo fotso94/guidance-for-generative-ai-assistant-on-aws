@@ -615,7 +615,7 @@ Permissions:
 ### Phase 1: Infrastructure Setup (Week 1)
 
 **Tasks:**
-1. ✅ Request Bedrock model access (Nova pro, Claude 4 Sonnet)
+1. ✅ Request Bedrock model access (Nova Pro, Claude 4 Sonnet)
 2. ✅ Create S3 bucket for Lambda code
 3. ✅ Upload Lambda function & layer to S3
 4. ✅ Fork GitHub repository (if using Amplify)

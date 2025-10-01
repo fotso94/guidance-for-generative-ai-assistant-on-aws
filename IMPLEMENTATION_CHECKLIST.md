@@ -7,7 +7,7 @@ This checklist guides you through deploying the GenAI Assistant from scratch. Fo
 
 ---
 
-## Phase 1: AWS Account Setup (30 minutes) (ALREADY DONE)
+## Phase 1: AWS Account Setup (30 minutes)
 
 ### 1.1 AWS Account Preparation
 - [ ] Have an active AWS account
@@ -16,7 +16,7 @@ This checklist guides you through deploying the GenAI Assistant from scratch. Fo
 - [ ] Select your deployment region (e.g., us-east-1)
 - [ ] Note your AWS Account ID: `_________________`
 
-### 1.2 Request Bedrock Model Access (ALREADY DONE)
+### 1.2 Request Bedrock Model Access
 - [ ] Navigate to Amazon Bedrock console
 - [ ] Go to "Model access" in left sidebar
 - [ ] Click "Manage model access"
